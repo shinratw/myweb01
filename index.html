@@ -1466,6 +1466,32 @@
 #mika-compare .mika-sound-toggle[aria-pressed=true]{background:#8c3828}#mika-compare .mika-sound-toggle:focus-visible{outline:2px solid white;outline-offset:3px}
 @media(max-width:480px){#mika-compare .mika-sound-toggle{top:8px;right:8px;padding:6px 9px;font-size:11px}}
 </style>
+
+<style id="training-nav-style">
+.page-Pill-switcher .pill-training { background:#2f4f42; color:#fff; font-weight:700; border:1px solid #2f4f42; display:inline-flex; align-items:center; }
+.page-Pill-switcher .pill-training:hover, .page-Pill-switcher .pill-training:focus-visible { background:#213e33; color:#fff; border-color:#213e33; box-shadow:0 4px 12px rgba(47,79,66,.22); }
+</style>
+
+<style id="mika-v56-responsive-nav">
+  .header-inner { max-width:1320px; }
+  .page-Pill-switcher {
+    display:grid; grid-template-columns:repeat(6,minmax(0,1fr));
+    width:100%; flex:0 0 100%; max-width:100%; gap:6px;
+  }
+  .page-Pill-switcher .pill-label {
+    display:flex; align-items:center; justify-content:center;
+    min-width:0; padding:8px 5px; font-size:0.8rem;
+    letter-spacing:0.02em; text-align:center; white-space:nowrap;
+  }
+  @media (max-width:1100px) {
+    .page-Pill-switcher { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  }
+  @media (max-width:600px) {
+    .header-inner { padding:12px 14px; }
+    .page-Pill-switcher { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .page-Pill-switcher .pill-label { white-space:normal; line-height:1.45; min-height:42px; }
+  }
+</style>
 </head>
 
 <body>
@@ -1510,11 +1536,12 @@
         </nav>
 
         <div class="page-Pill-switcher">
-          <label for="nav-ec" class="pill-label switch-btn-ec">01｜主力電商履歷</label>
+          <label for="nav-ec" class="pill-label switch-btn-ec">01｜電商經歷</label>
           <a href="https://shinratw.github.io/interview/cs-lab/" target="_blank" rel="noopener noreferrer" class="pill-label pill-agent">02｜AI 智慧客服 Agent</a>
-          <label for="nav-films" class="pill-label switch-btn-films">03｜AI 短影音作品集</label>
+          <label for="nav-films" class="pill-label switch-btn-films">03｜AI 短影音作品</label>
           <a href="https://shinratw.github.io/generator/" target="_blank" rel="noopener noreferrer" class="pill-label">04｜電商文案產生器</a>
-          <a href="https://pawlife-ai.shinra-tw.chatgpt.site/" target="_blank" rel="noopener noreferrer" class="pill-label">05｜寵物網站應用</a>
+          <a href="https://pawlife-ai.shinra-tw.chatgpt.site/" target="_blank" rel="noopener noreferrer" class="pill-label">05｜AI 寵物應用</a>
+<a class="pill-label pill-training" href="https://shinratw.github.io/train/" rel="noopener noreferrer" target="_blank" title="AI 專業課程結業證明、技能研習與自主應用成果">06｜AI 專業研習與認證</a>
         </div>
       </div>
     </header>
